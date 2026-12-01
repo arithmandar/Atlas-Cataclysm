@@ -6,6 +6,10 @@
 
 ## Change Log
 
+## v1.55.00 (Dec. 01, 2026)
+
+- TOC update to support WoW 12.1.7
+
 ### v1.54.01 (Nov. 12, 2026)
 
 - Retired LibBabble-Faction-3.0 and use WoW API call to get the faction info
